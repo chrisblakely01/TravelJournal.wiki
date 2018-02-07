@@ -1,0 +1,3 @@
+Welcome to the TravelJournal wiki! This is a personal project of mine that allows travellers to privately journel their experiences and attach images.
+
+h1. Project Overview
