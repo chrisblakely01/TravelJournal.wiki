@@ -36,24 +36,31 @@ h4. User
 The User table contains information about the user which allows them to login. (Password will be encrypted in the database).
 
 h4. Trip
+
 This table contains the information about a Trip, such as name, description, duration, and geo_location. One Trip can have many Journal_Entrys
 
 h4. Journal
+
 Journal table contains information about the users Journal. Currently one user can have only one Journal at a time. Each Journal, can have many Journal_Entrys
 
 h4. Journal_Entry
+
 Contains individual Journal Entries. Each Journal Entry contains the text for that entry, and belongs to one trip. One Journal_Entry can have multiple Journal_Image's. One Journal_Entry can have multiple Tag's
 
 h4. Journal_Image
+
 Stores the image location of an image. One image can belong to many Journal_Entrys
 
 h4. Journal_Entry_Image
+
 Many-to-Many relationship between Journal_Entry and Journal_Image
 
 h4. Tags
+
 Stores the tags to store against a Journal_Entry. One tag can belong to many Journal_Entrys
 
 h4. Journal_Entry_Tag
+
 Many-to-Many relationship between Journal_Entry and Tags
 
 
