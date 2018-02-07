@@ -26,4 +26,8 @@ A high level technical overview of this project is as follows:
 # Security/Authentication will be implemented to secure client/server communication, as well as authorise and verify users
 
 
+h2. Data Model
+<a href="https://ibb.co/etWewH"><img src="https://preview.ibb.co/cacKwH/Screen_Shot_2018_02_07_at_14_02_19.png" alt="Screen_Shot_2018_02_07_at_14_02_19" border="0"></a>
+
+
 
