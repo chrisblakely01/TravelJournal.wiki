@@ -1,0 +1,29 @@
+Welcome to the TravelJournal wiki! This is a personal project of mine that allows travellers to privately journel their experiences and attach images.
+
+h1. Project Overview
+
+h2. Features
+
+Below outlines the features I will implement in order to create a minimum viable product (MVP)
+
+# Users can create journal entries for a trip or location
+# Users can attach images or albums, stored on their phone 
+# Users will be able to view journal entires, and all stored images against that entry
+# Users will be able to tag journal entries & images with current location
+
+
+h1. Technical Approach
+
+h2. Overview
+
+A high level technical overview of this project is as follows:
+
+# The service layer and datastore will be hosted on AWS. 
+# PostgreSQL will be used as the database 
+# Docker will be used to containerise the application and docker swarm will be used for container orchestration
+# The service layer will be a spring boot application, and expose an API which client applications can use
+# The client will be an Android app created using Kotlin.
+# Security/Authentication will be implemented to secure client/server communication, as well as authorise and verify users
+
+
+
