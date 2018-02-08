@@ -43,6 +43,10 @@ h4. Journal
 
 Journal table contains information about the users Journal. Currently one user can have only one Journal at a time. Each Journal, can have many Journal_Entrys
 
+h4. Tags
+
+Stores the tags to store against a Journal_Entry. One tag can belong to many Journal_Entrys
+
 h4. Journal_Entry
 
 Contains individual Journal Entries. Each Journal Entry contains the text for that entry, and belongs to one trip. One Journal_Entry can have multiple Journal_Image's. One Journal_Entry can have multiple Tag's
@@ -55,13 +59,29 @@ h4. Journal_Entry_Image
 
 Many-to-Many relationship between Journal_Entry and Journal_Image
 
-h4. Tags
-
-Stores the tags to store against a Journal_Entry. One tag can belong to many Journal_Entrys
-
 h4. Journal_Entry_Tag
 
 Many-to-Many relationship between Journal_Entry and Tags
+
+
+h3. API
+
+The following outlines the API which the service layer will expose.
+```
+POST /{userId}/journals/ - Create a journal if none exists
+
+GET /{userId}/journals/{journal_id}/entries/ - Retrieves journal entries
+
+GET /{userId}/journals/{journal_id}/entries/{journal_entry_id} - Retrieve a single entry
+
+POST /{userId}/journals/{journal_id}/entries/ - Creates a journal entry
+
+DELETE /{userId}/journals/{journal_id}/entries/{journal_entry_id} - Delete a journal entry
+```
+
+
+
+
 
 
 
