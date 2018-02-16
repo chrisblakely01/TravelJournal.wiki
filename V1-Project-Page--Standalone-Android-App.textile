@@ -1,13 +1,13 @@
-
-h1. Technical Approach
-
 h2. Overview
 
 A high level technical overview and currently implemented features of this project is as follows:
 
-# The first instance, the app will run solely on the phone, with data being stored within the app itself.
+# Initially, the app will run solely on the phone, with data being stored within the app itself.
 
-h2. Initial Data Model
+h2. Initial DB Model
+
+Data will be stored on the phone using SQLite database
+
 <a href="https://ibb.co/etWewH"><img src="https://preview.ibb.co/cacKwH/Screen_Shot_2018_02_07_at_14_02_19.png" alt="Screen_Shot_2018_02_07_at_14_02_19" border="0"></a>
 
 h3. Table Descriptions
@@ -43,4 +43,12 @@ Many-to-Many relationship between Journal_Entry and Journal_Image
 h4. Journal_Entry_Tag
 
 Many-to-Many relationship between Journal_Entry and Tags
+
+h2. Android App
+
+TODO: Class Diagram
+
+TODO: Test Strategy
+
+TODO: Bootstrapping Test data & Mocks
 
