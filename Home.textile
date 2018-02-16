@@ -6,6 +6,7 @@ h2. Features
 
 Below outlines the features I will implement in order to create a minimum viable product (MVP)
 
+# Users will be able to login, and create their journal if it doesn't exist
 # Users can create journal entries for a trip or location
 # Users can attach images or albums, stored on their phone 
 # Users will be able to view journal entires, and all stored images against that entry
@@ -17,6 +18,10 @@ h1. Technical Approach
 h2. Overview
 
 A high level technical overview of this project is as follows:
+
+# The first instance, the app will run solely on the phone, with data being stored within the app itself.
+
+In future, the app will communicate with the cloud to sync data between the server & app. This allows for other clients to be implemented, i.e web. Some notes on this:
 
 # The service layer and datastore will be hosted on AWS. 
 # PostgreSQL will be used as the database 
@@ -64,7 +69,7 @@ h4. Journal_Entry_Tag
 Many-to-Many relationship between Journal_Entry and Tags
 
 
-h3. API
+h3. API (For future versions)
 
 The following outlines the API which the service layer will expose.
 ```
