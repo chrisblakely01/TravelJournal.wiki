@@ -44,18 +44,3 @@ h4. Journal_Entry_Tag
 
 Many-to-Many relationship between Journal_Entry and Tags
 
-
-h3. API (For future versions)
-
-The following outlines the API which the service layer will expose.
-```
-POST /{userId}/journals/ - Create a journal if none exists
-
-GET /{userId}/journals/{journal_id}/entries/ - Retrieves journal entries
-
-GET /{userId}/journals/{journal_id}/entries/{journal_entry_id} - Retrieve a single entry
-
-POST /{userId}/journals/{journal_id}/entries/ - Creates a journal entry
-
-DELETE /{userId}/journals/{journal_id}/entries/{journal_entry_id} - Delete a journal entry
-```
