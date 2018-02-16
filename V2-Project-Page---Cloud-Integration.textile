@@ -1,8 +1,25 @@
-In future, the app will communicate with the cloud to sync data between the server & app. This allows for other clients to be implemented, i.e web. Some notes on this:
+h2. Features Overview
+
+In this version, the app will communicate with the cloud to sync data between the server & app. This allows for other clients to be implemented, i.e web. Some notes on this:
 
 # The service layer and datastore will be hosted on AWS. 
 # PostgreSQL will be used as the database 
 # Docker will be used to containerise the application and docker swarm will be used for container orchestration
 # The service layer will be a spring boot application, and expose an API which client applications can use
-# The client will be an Android app created using Kotlin.
 # Security/Authentication will be implemented to secure client/server communication, as well as authorise and verify users
+
+
+h2. API 
+
+The following outlines the API which the service layer will expose.
+```
+POST /{userId}/journals/ - Create a journal if none exists
+
+GET /{userId}/journals/{journal_id}/entries/ - Retrieves journal entries
+
+GET /{userId}/journals/{journal_id}/entries/{journal_entry_id} - Retrieve a single entry
+
+POST /{userId}/journals/{journal_id}/entries/ - Creates a journal entry
+
+DELETE /{userId}/journals/{journal_id}/entries/{journal_entry_id} - Delete a journal entry
+```
